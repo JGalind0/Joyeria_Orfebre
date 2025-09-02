@@ -1,0 +1,217 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+
+
+/* Header */
+header {
+    background-color: #ffcc00;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #e6b800;
+}
+
+header .logo {
+    border-radius: 50%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #e6b800;
+    color: #fff;
+}
+
+/* Banner */
+#banner {
+    position: relative;
+    text-align: center;
+    margin: 20px 0;
+}
+
+#banner .banner-slide img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#banner .banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #FFD700; /* Cambia el color del texto (dorado) */
+    font-family: 'Georgia', serif; /* Cambia el tipo de letra */
+    font-size: 1.3rem; /* Ajusta el tamaño si lo deseas */
+    text-shadow: 2px 2px 8px #000; /* Sombra para mejor visibilidad */
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente del cuadro */
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#banner .banner-text,
+#banner .banner-text h2,
+#banner .banner-text p {
+    color: #fff !important; 
+    font-family: 'Georgia', serif;
+}
+
+/* Productos destacados */
+#destacados {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+    gap: 20px;
+}
+
+.producto.destacado {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto.destacado:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.producto.destacado img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.producto.destacado h3 {
+    margin: 10px 0;
+    color: #444;
+}
+
+.producto.destacado p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.producto.destacado button {
+    background-color: #ffcc00;
+    color: #333;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.producto.destacado button:hover {
+    background-color: #e6b800;
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+.recuadro {
+    margin: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.recuadro img {
+    border-radius: 10px;
+}
+
+.recuadro p {
+    margin: 0;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+/* Botón Eliminar */
+.button-eliminar {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 12px;
+  cursor: pointer;
+  border-radius: 3px;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.button-eliminar:hover {
+  background-color: #a71d2a;
+}
+
+h1, h2, h3 {
+    color: #444;
+}
+
+h4 {
+    color: #ffffff;
+}
+
+
+
+
+
+
+
+
+
